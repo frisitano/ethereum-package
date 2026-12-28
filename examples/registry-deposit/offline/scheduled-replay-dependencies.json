@@ -1,0 +1,40 @@
+{
+  "format": 1,
+  "parent": {
+    "commit": "a6aab0b3cf3f6c9f84afc068c587cfbf02ffb5e7",
+    "tree": "f4cba9c04a4b72e0eee403785a2b2cdad96e5bdf",
+    "reviewed_producer": "fa5bb10b64272f76b3cf88226a57e062f10c7cd2",
+    "reviewed_producer_tree": "2ffb5badcf5ba4f4981041cb4d643831ccd1e0ae"
+  },
+  "el": {
+    "repository": "execution-specs",
+    "commit": "0842d0c79682c34a758da31eaf3784047ce3706b",
+    "tree": "88a370b05f6e7be804d909a07c0c1871651ef612",
+    "delta_base": "3ee2a2f23f0f6907c5829ac51ba097eef68b2ace",
+    "interface": "python -m ethereum_spec_tools.registry_replay INPUT OUTPUT"
+  },
+  "cl": {
+    "repository": "consensus-specs",
+    "commit": "f7a8eaeb492e6b7bc343858b7f23836d1ea31f9f",
+    "tree": "3fccc0abf3f6aeb516c792cbe627290b274f3d7a",
+    "delta_base": "945ec4b0a669a1364344b5d1eec70f8539ee4962",
+    "interface": "generated minimal Heze and width-14 Izar reference specs"
+  },
+  "runtime": {
+    "repository": "system-contracts",
+    "commit": "2911559a0221adbed1fe37c721d7aeed4e3466bf",
+    "tree": "7c72bc5974591e231ce4f1c505705fb20e3456b8",
+    "interface": "EELS fork allocation of the candidate deposit runtime"
+  },
+  "sha256": {
+    "el_lock": "e87e023a1cac649926694b5bcd9769becee1640be2a8924956ba77e729465881",
+    "el_pyproject": "c808047035be4e2c8d8335381fc6fc8d1e24f831400634fbc301d35a162484f4",
+    "el_adapter": "026924577f2bf007b8ceae9919eae97fc52ae349f5e5316f050544b06d47e9bf",
+    "cl_lock": "76bc59fa71a229d19c3c5dda7294e25737f89e2b6543e0f8ca8335a8b0a645c4",
+    "cl_config": "8c56a7d352dc6c93b128c4ab53bfe69195a05e6b0a5ea25c7f81a826ea626941",
+    "cl_heze_minimal": "24d05d9d0abfc39668e5147f4bf304cde700569885a6505a94b91fad2b43cd1f",
+    "cl_izar_minimal": "0f8baab50c77c05b9c699d20b201c1b6b51be00b85082acdf5e5fa82eae175ac",
+    "runtime_decoded": "3a36056bf223e70b3c974a54095f1c80e86ade8e48c71c210be1872ac7ac04bf",
+    "original_private_driver": "5b3f81a7ff395d15b035d8e5e692c9b154eb9ca619f7c00293570a2791aa8982"
+  }
+}
